@@ -10,7 +10,7 @@ Okey Masası, internet bağlantısı gerektirmeyen bir Okey ve 101 Okey oyunudur
 * İstatistikler ve oyun kaydı
 * İnternet bağlantısı olmadan oynama
 * Hesap açmadan kullanım
-* Tek seferlik satın alma ile reklamsız sürüm
+* Tamamen ücretsiz; reklam ve uygulama içi satın alma yok
 
 ## Destek
 
@@ -18,7 +18,7 @@ Sorularınız, önerileriniz ve hata bildirimleriniz için: infoelizapps@gmail.c
 
 ## Gizlilik Politikası
 
-Okey Masası hesap gerektirmez; oyun verileriniz yalnızca cihazınızda saklanır. Uygulamada Google AdMob reklamları gösterilir. Ayrıntılar için [Gizlilik Politikası ve KVKK Aydınlatma Metni](gizlilik-politikasi.md) sayfasına göz atabilirsiniz.
+Okey Masası hesap gerektirmez; oyun verileriniz yalnızca cihazınızda saklanır. Uygulamada reklam yoktur ve kişisel veri toplanmaz. Ayrıntılar için [Gizlilik Politikası ve KVKK Aydınlatma Metni](gizlilik-politikasi.md) sayfasına göz atabilirsiniz.
 
 ## Önemli Not
 
