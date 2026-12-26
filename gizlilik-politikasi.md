@@ -1,8 +1,8 @@
 # Okey Masası – Gizlilik Politikası ve KVKK Aydınlatma Metni
 
-Son güncelleme: 20 Aralık 2026
-
 Bu metin, ElizApps tarafından geliştirilen Okey Masası mobil uygulamasının kullanıcı verilerini nasıl ele aldığını, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında açıklamaktadır.
+
+**Son güncelleme:** 26 Aralık 2026
 
 ## 1. Veri Sorumlusu
 
@@ -26,15 +26,15 @@ Uygulamada reklam gösterildiği için, reklam hizmeti sağlayıcısı tarafınd
 
 ## 3. Uygulama İçeriği
 
-Uygulamadaki taşlar, oyun kuralları, bot rakipler ve ipuçları oyun içeriğidir ve kullanıcılara ait kişisel veri içermez. Oyun tamamen cihazınızda çalışır; internet bağlantısı yalnızca reklamlar ve uygulama içi satın almalar için kullanılır.
+Taşlar, oyun kuralları, bilgisayar rakipler, sesler ve ipuçları oyun içeriğidir ve kullanıcılara ait kişisel veri içermez. Oyun tamamen cihazınızda çalışır; internet bağlantısı yalnızca reklamlar ve uygulama içi satın almalar için kullanılır.
 
 ## 4. Cihazda Saklanan Bilgiler
 
-Oyuncu adınız (gerçek adınız olması gerekmez, takma ad girebilirsiniz), seçtiğiniz avatar, istatistikleriniz, kayıtlı oyununuz, oyun ayarlarınız, reklamsız sürüm satın alma durumunuz ve reklam gösterim sayaçları yalnızca cihazınızda saklanır ve geliştiriciye iletilmez. Uygulamayı sildiğinizde veya Ayarlar'dan sıfırladığınızda bu bilgiler de silinir.
+Oyuncu adınız (gerçek adınız olması gerekmez, takma ad girebilirsiniz), seçtiğiniz avatar, istatistikleriniz, kayıtlı oyununuz, oyun ayarlarınız, reklamsız sürüm satın alma durumunuz ve reklam gösterim sayaçları yalnızca cihazınızda saklanır ve geliştiriciye iletilmez. Uygulamayı sildiğinizde bu bilgiler de silinir; istatistiklerinizi ve kayıtlı oyununuzu dilediğiniz an Ayarlar'dan sıfırlayabilirsiniz. Cihazınızın kendi yedekleme özelliği (iCloud, Google) açıksa uygulama verileri de o yedeğe dahil olabilir; bu yedek sizin hesabınızdadır.
 
 ## 5. Reklamlar (Google AdMob)
 
-Ücretsiz sürümde Google AdMob aracılığıyla reklam gösterilir: menü ekranlarında banner reklamlar ile oyunlar arası ve oyun sonu gibi doğal geçişlerde sınırlı sayıda tam ekran (geçiş) reklam. Uygulamada ödüllü reklam bulunmaz. Reklamsız sürümü satın aldığınızda reklam gösterilmez.
+Ücretsiz sürümde Google AdMob aracılığıyla reklam gösterilir: en az bir oyun bitirildikten sonra ana menüde banner reklam, eller arasında ve oyun sonunda sınırlı sayıda tam ekran (geçiş) reklam. Reklamsız sürümü satın aldığınızda reklam gösterilmez.
 
 Reklamların gösterilmesi, ölçülmesi ve reklam sahtekârlığının önlenmesi amacıyla Google ve reklam iş ortakları tarafından şu veriler işlenebilir:
 
@@ -79,7 +79,7 @@ Taleplerinizi infoelizapps@gmail.com adresine iletebilirsiniz; başvurunuz en ge
 
 ## 11. Değişiklikler
 
-Bu gizlilik politikası gerektiğinde güncellenebilir. Güncel metin her zaman bu sayfada yayımlanır.
+Bu gizlilik politikası gerektiğinde güncellenebilir. Güncel metin her zaman destek sayfamızda yayımlanır.
 
 ## 12. İletişim
 
